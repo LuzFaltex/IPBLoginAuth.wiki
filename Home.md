@@ -9,7 +9,7 @@ Welcome to the WBBLoginAuth wiki!
     $wgWBBDBUsername = 'forum_db_username';
     $wgWBBDBPassword = 'forum_db_password';
     $wgWBBDBDatabase = 'forum_db_name';
-    $wgWBBDBPrefix = 'forum_db_prefix'; // Defaults to empty string
+    $wgWBBDBPrefix = 'forum_db_prefix'; // Defaults to an empty string
 
 * **It is _strongly_ recommended that you create a new forum user account for this which has read-only access.**
 * Configure as required
